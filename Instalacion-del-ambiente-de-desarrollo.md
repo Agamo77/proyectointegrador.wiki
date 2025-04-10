@@ -1,0 +1,14 @@
+Para instalar el ambiente de desarrollo y poder trabajar con la aplicacion seguiremos los siguientes pasos:
+
+1) Instalar JDK 23:
+Accede a https://www.oracle.com/java/technologies/javase/jdk23-archive-downloads.html y descarga Java SE Development Kit 23. Escoge el tipo de descarga que corresponda a tu sistema operativo. Una vez que descarges el instalador haz doble click sobre el.
+
+a) En la primer pantalla haz click en NEXT
+b) En la segunda pantalla escoge la ubicacion en donde quieres instalarlo y haz click en NEXT
+c) El wizard se encargara de la instalacion. Al terminar haz click en FINISH.
+d) Verifica que esta bien instalado abriendo una terminal cmd y corriendo el siguiente comando: echo %JAVA_HOME% . Si esta bien instalado la terminal te devolvera el path en donde esta instalado.
+
+
+2) Instalar GlassFish
+a) Accede a https://projects.eclipse.org/projects/ee4j.glassfish y descarga GlassFish 7
+b) El archivo será un .zip. Descomprímelo donde tú quieras (ejemplo: C:\glassfish7)
