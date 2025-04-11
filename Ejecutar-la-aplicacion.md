@@ -17,3 +17,5 @@ c) Crear usuario administrador - Se creara un usuario llamado "fumires" que tend
 4) Iniciemos el servidor GlassFish. Navega a \glassfish7\bin y abre una terminal cmd. Escribe el siguiente comando: asadmin start-domain. El servidor debe iniciar sin marcar ningun error. Debes recibir el mensaje "Command start-domain executed successfully.".
 
 5) Probemos el acceso. Minimiza la ventana de CMD (NO LA CIERRES PORQUE ESTO DETIENE EL SERVIDOR) y navega a la direccion http://localhost:8080/fumigacionesr/ a traves de tu navegador. Deberias ver la pagina principal que dice "Bienvenido a Fumigaciones Residenciales!". Ahora accede a http://localhost:8080/fumigacionesr/admin.html. Deberias recibir la pantalla de "Acceso de Administrador".
+
+6) Si las dos direcciones mencionadas en el punto 5 estan disponibles felicidades! La aplicacion esta funcionando!
