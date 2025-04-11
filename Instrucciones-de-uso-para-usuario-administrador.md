@@ -1,7 +1,7 @@
 La aplicacion FumigacionesR tiene una plataforma de admnistrador que no esta ligada al portal que utiliza el usuario final. Esta plataforma esta destinada a los empleados de la empresa para que puedan revisar solicitudes de cotizacion y modificar los precios unitarios que se utilizan para hacer el calculo de las cotizacions. Para entrar al portal sigue estos pasos:
 
 1) Accede a la URL de administrador: http://localhost:8080/fumigacionesr/admin.html e ingresa con tu usuario.
-NOTA: El usuario por defecto de administrador es fumiadmin / fumiadmin123. Si es necesario se puede crear un usuario y contraseña nuevos en la base de datos. Si necesitas informacion sobre esto accede a la pagina "Funcionamiento tecnico" de esta Wiki.
+NOTA: El usuario por defecto de administrador es fumiadmin / fumiadmin123. Si es necesario se puede crear un usuario y contraseña nuevos en la base de datos.
 ![image](https://github.com/user-attachments/assets/35a4c4e4-a775-43ed-ab2c-4f64ad70a052)
 
 2) Despues de iniciar sesion sera recibido por la pagina de administracion. Aqui hay dos opciones: Ver Solicitudes y Modificar Costos de Referencia. Primero trabajaremos con Ver Solicitudes. Haz click en ese boton.
