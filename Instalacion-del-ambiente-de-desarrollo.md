@@ -14,3 +14,10 @@ a) Accede a https://projects.eclipse.org/projects/ee4j.glassfish y descarga Glas
 b) El archivo será un .zip. Descomprímelo donde tú quieras (ejemplo: C:\glassfish7)
 c) Abre una terminal CMD en glassfish7\bin y corre el comando asadmin start-domain para iniciar el servidor.
 d) Valida que esta arriba accediendo al panel de administracion en http://localhost:4848. Deberias poder entrar al panel y ver las opciones disponibles.
+
+3) Instalar SQL Server Express
+SQL Server Express es la base de datos que utiliza nuestra aplicacion y puedes conseguirlo gratis de Microsoft.
+a) Accede a https://www.microsoft.com/en-us/sql-server/sql-server-downloads y selecciona la descarga de Express edition que esta en la parte inferior derecha de la pantalla. Ejecuta el instalador que descargaste.
+b) En el instalador, selecciona la opcion de instalacion BASIC, acepta los terminos y condiciones y termina la instalacion. No hay necesidad de hacer modificaciones a los defaults del wizard.
+c) El nombre de tu instancia es muy importante y por default sera localhost\SQLEXPRESS
+d) Accede a services.msc y asegurate de que el servicio llamado "SQL Server (SQLEXPRESS)" este corriendo
