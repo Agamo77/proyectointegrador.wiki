@@ -13,3 +13,7 @@ c) Crear usuario administrador - Se creara un usuario llamado "fumires" que tend
 2) Descarga el archivo .WAR de la aplicacion desde el release BETA 1.0 aqui en GitHub. El link es: https://github.com/Agamo77/proyectointegrador/releases/download/BETA1/fumigacionesr.war . Este archivo contiene la aplicacion y sera utilizado por GlassFish7 para desplegarla.
 
 3) Navega a tu instalacion de glassfish y copia el archivo fumigacionesr.war en glassfish7\glassfish\domains\domain1\autodeploy. Con esto haremos que el servidor despliegue la aplicacion automaticamente al iniciar.
+
+4) Iniciemos el servidor GlassFish. Navega a \glassfish7\bin y abre una terminal cmd. Escribe el siguiente comando: asadmin start-domain. El servidor debe iniciar sin marcar ningun error. Debes recibir el mensaje "Command start-domain executed successfully.".
+
+5) Probemos el acceso. Minimiza la ventana de CMD (NO LA CIERRES PORQUE ESTO DETIENE EL SERVIDOR) y navega a la direccion http://localhost:8080/fumigacionesr/ a traves de tu navegador. Deberias ver la pagina principal que dice "Bienvenido a Fumigaciones Residenciales!". Ahora accede a http://localhost:8080/fumigacionesr/admin.html. Deberias recibir la pantalla de "Acceso de Administrador".
