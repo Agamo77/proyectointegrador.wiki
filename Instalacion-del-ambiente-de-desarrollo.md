@@ -12,3 +12,5 @@ d) Verifica que esta bien instalado abriendo una terminal cmd y corriendo el sig
 2) Instalar GlassFish
 a) Accede a https://projects.eclipse.org/projects/ee4j.glassfish y descarga GlassFish 7
 b) El archivo será un .zip. Descomprímelo donde tú quieras (ejemplo: C:\glassfish7)
+c) Abre una terminal CMD en glassfish7\bin y corre el comando asadmin start-domain para iniciar el servidor.
+d) Valida que esta arriba accediendo al panel de administracion en http://localhost:4848. Deberias poder entrar al panel y ver las opciones disponibles.
